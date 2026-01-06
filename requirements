@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+openpyxl
+
+What each library is used for
+
+1. pandas → data loading, cleaning, grouping, analysis
+2. numpy → numerical operations used by pandas internally
+3. matplotlib → generating charts & visualizations
+4. openpyxl → allows Python to read Excel files (.xlsx)
